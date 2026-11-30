@@ -190,15 +190,14 @@ Jexxa reads `jexxa-application.properties` from the classpath.
 
 ## Key Features
 
-- **Technology-agnostic core:** clean separation of domain logic and infrastructure
-- **Visible control flow:** clear orchestration of application logic
-- **Team-friendly design:** scales well with cross-functional DDD teams
-- **Built-in adapters:** REST (RMI style), JMS, JDBC, in-memory DB, S3 storage
-- **Event streaming:** Apache Kafka and Kafka-compatible platforms via the [ESPAdapters](https://github.com/jexxa-projects/ESPAdapters) project
-- **Resilient microservice patterns:** transactional outbox, fail-fast startup combined with controlled retry strategies
-- **Architecture validation:** Are part of Jexxa's maven archetype, enforces architectural rules and prevents erosion through automated validation
-
-
+* Technology-agnostic core: Clean separation of domain logic and infrastructure, following the Ports & Adapters architecture.
+* Visible control flow: Explicit orchestration of application logic without hidden framework mechanisms.
+* Team-friendly design: Supports cross-functional teams and Domain-Driven Design (DDD).
+* Modular infrastructure adapters: REST (RPC style), JMS, JDBC, in-memory persistence, Kafka, and S3 storage through [JexxaAdapters](https://github.com/jexxa-projects/JexxaAdapters).
+* Flexible dependency management: Scenario-specific starters for quick setup and a centralized BOM for selecting individual modules with compatible versions.
+* Resilient integration patterns: Transactional outbox, fail-fast startup, and controlled retry strategies.
+* Automated architecture validation: Architectural rules included in Jexxa’s Maven archetype help enforce architectural boundaries and prevent architecture erosion.
+  
 ### Architecture at a glance
 
 ![System-Architektur](./docs/images/hexagon.png)
