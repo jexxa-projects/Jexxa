@@ -10,7 +10,7 @@
 
 > Jexxa is not a general-purpose framework like Spring. It focuses solely on the business layer and clear system boundaries.
 
-**Quick links:** [Quickstart](#quickstart) · [Architecture](https://jexxa-projects.github.io/Jexxa/jexxa_architecture.html) · [Reference](https://jexxa-projects.github.io/Jexxa/jexxa_reference.html) · [Tutorials](https://github.com/jexxa-projects/JexxaTutorials)
+**Quick links:** [Why Jexxa](#why-jexxa) · [Quickstart](#quickstart) · [Key Features](#key-features) · [Ecosystem](#documentation-and-ecosystem) · [Architecture](https://jexxa-projects.github.io/Jexxa/jexxa_architecture.html) · [Reference](https://jexxa-projects.github.io/Jexxa/jexxa_reference.html) · [Tutorials](https://github.com/jexxa-projects/JexxaTutorials)
 
 ## Why Jexxa?
 
@@ -206,7 +206,7 @@ All arrows show source-code dependencies: every adapter depends on the business 
 
 Read more in the [architecture overview](https://jexxa-projects.github.io/Jexxa/jexxa_architecture.html).
 
-## Jexxa in Practice
+### Jexxa in Practice
 
 The architectural principles behind Jexxa have been applied in industrial production environments since 2020, including systems for blast furnace, steelworks, and rolling mill processes. Such systems must remain maintainable for decades while integrating both legacy systems and modern cloud-native technologies.
 
