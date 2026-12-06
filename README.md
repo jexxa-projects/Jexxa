@@ -139,7 +139,7 @@ dependencies {
 
 </details>
 
-**Available adapters:** Jexxa provides optional adapters for REST, JDBC, JMS, S3, and other integrations. See [JexxaAdapters](https://github.com/jexxa-projects/JexxaAdapters) for the complete list of available modules and their documentation.
+**Available adapters:** Jexxa provides optional adapters for REST, JDBC, JMS, S3, and other integrations. See [JexxaAdapters](https://github.com/jexxa-projects/JexxaAdapters#modules) for the complete list of available modules and their documentation.
 
 **Note:** The Starter includes a predefined set of modules, while the BOM only manages dependency versions. Use the Starter for convenience or the BOM for a tailored setup.
 
@@ -193,7 +193,7 @@ Jexxa reads `jexxa-application.properties` from the classpath.
 * Technology-agnostic core: Clean separation of domain logic and infrastructure, following the Ports & Adapters architecture.
 * Visible control flow: Explicit orchestration of application logic without hidden framework mechanisms.
 * Team-friendly design: Supports cross-functional teams and Domain-Driven Design (DDD).
-* Modular infrastructure adapters: REST (RPC style), JMS, JDBC, in-memory persistence, Kafka, and S3 storage through [JexxaAdapters](https://github.com/jexxa-projects/JexxaAdapters).
+* Modular infrastructure adapters: REST (RPC style), JMS, JDBC, in-memory persistence, Kafka, and S3 storage through [JexxaAdapters](https://github.com/jexxa-projects/JexxaAdapters#modules)
 * Flexible dependency management: Scenario-specific starters for quick setup and a centralized BOM for selecting individual modules with compatible versions.
 * Resilient integration patterns: Transactional outbox, fail-fast startup, and controlled retry strategies.
 * Automated architecture validation: Architectural rules included in Jexxa’s Maven archetype help enforce architectural boundaries and prevent architecture erosion.
