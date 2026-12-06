@@ -172,9 +172,29 @@ If you prefer to declare `jexxa-test` directly, its group ID remains unchanged: 
 
 ## Step 4: Review Configuration
 
-Existing `io.jexxa.*` configuration properties remain unchanged for the migrated REST, JDBC, and JMS integrations. Moving the adapters to new Java packages does not require renaming these properties.
+While the `io.jexxa.*` property keys remain unchanged, **you must update any fully qualified Java class names referenced as property values** to match the new package structure.
 
-Keep your existing properties files and verify any adapter-specific configuration used by your application.
+Review your `jexxa-application.properties` (and any test or environment-specific property files) and verify the following properties:
+
+* **`io.jexxa.jms.strategy`**  
+  Update the class name if you reference an adapter implementation directly, for example:
+  ```properties
+  io.jexxa.jms.strategy = io.jexxa.adapters.core.drivenadapter.messaging.MessageLogger
+  ```
+
+* **`io.jexxa.repository.strategy`**  
+  Update referenced repository implementations to the new package path, for example:
+  ```properties
+  io.jexxa.repository.strategy = io.jexxa.adapters.core.drivenadapter.persistence.repository.imdb.IMDBRepository
+  ```
+* **`io.jexxa.objectstore.strategy`**
+  Update referenced repository implementations to the new package path, for example:
+  ```properties
+  io.jexxa.objectstore.strategy = io.jexxa.adapters.core.drivenadapter.persistence.objectstore.imdb.IMDBObjectStore
+  ```
+
+Keep your existing property keys and verify any remaining adapter-specific configuration used by your application.
+
 
 ---
 
