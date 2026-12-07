@@ -22,7 +22,7 @@ skinparam component {
 rectangle "Driving adapters" as Driving <<Driving>> {
     component "REST (RMI style)" as REST
     component "JMS" as JMS_IN
-    component "Kafka (ESPAdapters)" as KAFKA_IN
+    component "Kafka" as KAFKA_IN
 }
 
 rectangle "Business core" as Core <<Core>> {
@@ -34,7 +34,7 @@ rectangle "Business core" as Core <<Core>> {
 rectangle "Driven adapters" as Driven <<Driven>> {
     component "JDBC / in-memory DB / S3" as JDBC
     component "JMS " as JMS
-    component "Kafka (ESPAdapters)" as KAFKA
+    component "Kafka" as KAFKA
 }
 
 ' Verbindungen von Driving zu Core (Beschriftung angepasst auf "triggers")
