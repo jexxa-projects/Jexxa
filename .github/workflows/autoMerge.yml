@@ -21,10 +21,10 @@ jobs:
         with:
           github-token: "${{ secrets.GITHUB_TOKEN }}"
 
-      # 2. Auto-Merge aktivieren, wenn es sich um Minor oder Patch handelt
-      - name: Enable auto-merge for Dependabot PRs
+      # 2. Direkt mergen, wenn es sich um Minor oder Patch handelt
+      - name: Merge Dependabot PRs
         if: steps.metadata.outputs.update-type == 'version-update:semver-patch' || steps.metadata.outputs.update-type == 'version-update:semver-minor'
-        run: gh pr merge --auto --squash "$PR_URL"
+        run: gh pr merge --squash "$PR_URL"
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
