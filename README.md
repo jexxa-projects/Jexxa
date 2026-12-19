@@ -200,7 +200,7 @@ Jexxa reads `jexxa-application.properties` from the classpath.
   
 ### Architecture at a glance
 
-![System-Architektur](./docs/images/hexagon.png)
+![System-Architecture](./docs/images/hexagon.png)
 
 All arrows show source-code dependencies: every adapter depends on the business core, never the other way round (dependency inversion).
 
