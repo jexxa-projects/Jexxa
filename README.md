@@ -39,7 +39,7 @@ Jexxa offers two ways to manage dependencies:
 
 The `jexxa-starter-business` provides a convenient starting point for building business applications with Jexxa.
 
-<summary><b>Maven</b></summary>
+<b>Maven</b>
 
 ```xml
 <dependencies>
@@ -59,7 +59,7 @@ The `jexxa-starter-business` provides a convenient starting point for building b
 ```
 
 
-<summary><b>Gradle (Groovy DSL)</b></summary>
+<b>Gradle (Groovy DSL)</b>
 
 ```groovy
 dependencies {
