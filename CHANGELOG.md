@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## \[10.0.1] - 2026-12-28
+### Fixed
+- Updated dependencies
+- *(deps-dev)* Bump org.codehaus.mojo:versions-maven-plugin ([#819](https://github.com/jexxa-projects/Jexxa/issues/819)) - ([b6ec5e3](https://github.com/jexxa-projects/Jexxa/commit/b6ec5e32265515947a2117d53a69c3c146466aa3))
+- *(deps-dev)* Bump org.apache.activemq:artemis-jms-client ([#828](https://github.com/jexxa-projects/Jexxa/issues/828)) - ([3d470a6](https://github.com/jexxa-projects/Jexxa/commit/3d470a637b507e49278b9494476a7c1165055a8e))
+- *(deps-dev)* Bump org.apache.maven.plugins:maven-source-plugin ([#829](https://github.com/jexxa-projects/Jexxa/issues/829)) - ([d2ab274](https://github.com/jexxa-projects/Jexxa/commit/d2ab274daad1ef073772b371e73a03f09bfe6683))
+
+
 ## \[10.0.0] – Modular Dependency Management and Starters
 
 > **Breaking Changes & Migration:** Starting with Jexxa 10.0.0, infrastructure adapters have been extracted into the modular **JexxaAdapters** project and transitive JDBC/JMS dependencies were removed from `jexxa-core`. See the **[Migration Guide](docs/MIGRATION.md#migration-guide-upgrading-from-jexxa-9-to-10)** for step-by-step upgrade instructions.
